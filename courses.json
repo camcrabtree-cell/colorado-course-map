@@ -1,8 +1,8 @@
 {
   "meta": {
     "schema_version": 3,
-    "generated_at": "2026-12-17T20:26:27.826431Z",
-    "generated_at_unix": 1797539187,
+    "generated_at": "2026-12-17T20:27:48.013501Z",
+    "generated_at_unix": 1797539268,
     "count": 300,
     "source_file": "co_courses.xlsx",
     "warnings": [
@@ -2752,8 +2752,8 @@
       "played": true,
       "order": 151,
       "first_played": "2026-09-15",
-      "video_url": null,
-      "has_video": false,
+      "video_url": "https://www.instagram.com/p/DgbPD89hmt5/",
+      "has_video": true,
       "cost_level": 1,
       "accessibility_level": 1,
       "cam_ranking": 130,
