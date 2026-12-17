@@ -1,0 +1,7 @@
+<?xml version="1.0"?><rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"><channel><title>TEST</title>
+<item><title>SYNTHETIC TEST: Not a Real Episode</title><guid>test-synthetic-1</guid>
+<pubDate>Thu, 17 Dec 2026 15:00:00 -0700</pubDate><link>https://camcrabtree.podbean.com/</link>
+<enclosure url="https://mcdn.podbean.com/mf/web/3ympyp4qev4pybjd/Intro.mp3" type="audio/mpeg"/>
+<itunes:image href="https://pbcdn1.podbean.com/imglogo/image-logo/22950307/Navy_cream_and_orange_podcast_logobt77o.png"/>
+<description>Synthetic Test Drive entry to prove new feed items appear without editing the page.</description>
+<itunes:duration>593</itunes:duration></item></channel></rss>
