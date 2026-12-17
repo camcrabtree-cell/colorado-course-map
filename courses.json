@@ -1,8 +1,8 @@
 {
   "meta": {
     "schema_version": 3,
-    "generated_at": "2026-12-17T20:36:55.293178Z",
-    "generated_at_unix": 1797539815,
+    "generated_at": "2026-12-17T20:54:29.176644Z",
+    "generated_at_unix": 1797540869,
     "count": 300,
     "source_file": "co_courses.xlsx",
     "warnings": [
@@ -47,7 +47,7 @@
       "has_video": true,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": 135,
+      "cam_ranking": 141,
       "anecdote": "I don’t know why I love this place so much, but every time I play here, it’s just fun. Maybe I just love any par 3 that doesn’t require me to carry anything above a wedge.\nPlus, it’s BYOB. Like, for real. They encourage it.",
       "apple_maps": "https://maps.apple.com/?q=660%20E.%20Iliff%20Ave%2C%20Denver%2C%20CO%2080210",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=660%20E.%20Iliff%20Ave%2C%20Denver%2C%20CO%2080210"
@@ -68,7 +68,7 @@
       "has_video": true,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": 109,
+      "cam_ranking": 114,
       "anecdote": "I was the interim head pro here for a few months. I heard Bill Murray has a house on this course. That’s pretty much all there is to say about this course.",
       "apple_maps": "https://maps.apple.com/?q=4999%20Vrain%20St%2C%20Denver%2C%20CO%2080212",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=4999%20Vrain%20St%2C%20Denver%2C%20CO%2080212"
@@ -173,7 +173,7 @@
       "has_video": false,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": 6,
+      "cam_ranking": 122,
       "anecdote": "This is the finest course in Colorado, and by that, I mean it’s fine. It has a couple of cool holes, including one where you hit over a fence. I mostly reference this course as a joke when people ask what my favorite course is.",
       "apple_maps": "https://maps.apple.com/?q=14001%20W.%2032nd%20Ave%2C%20Golden%2C%20CO%2080401",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=14001%20W.%2032nd%20Ave%2C%20Golden%2C%20CO%2080401"
@@ -299,7 +299,7 @@
       "has_video": true,
       "cost_level": 5,
       "accessibility_level": 2,
-      "cam_ranking": 11,
+      "cam_ranking": 12,
       "anecdote": "First course I ever worked at. I’d say if you play both courses from the tips, this course is way harder than the East Course. If you’re looking for views, this is the Broadmoor course to play. Best “mountain” course I’ve played.",
       "apple_maps": "https://maps.apple.com/?q=1%20Lake%20Avenue%2C%20Colorado%20Springs%2C%20CO%2080906",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=1%20Lake%20Avenue%2C%20Colorado%20Springs%2C%20CO%2080906"
@@ -320,7 +320,7 @@
       "has_video": true,
       "cost_level": null,
       "accessibility_level": 3,
-      "cam_ranking": 12,
+      "cam_ranking": 13,
       "anecdote": "I don’t like most Jack courses, but this place is so damn good. I’ll play here any chance I get. I’d be a member here if I could. I do see charity events here occasionally, so there are at least a few chances to get on",
       "apple_maps": "https://maps.apple.com/?q=2405%20S%20Yosemite%20St%2C%20Denver%2C%20CO%2080231",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=2405%20S%20Yosemite%20St%2C%20Denver%2C%20CO%2080231"
@@ -341,7 +341,7 @@
       "has_video": true,
       "cost_level": null,
       "accessibility_level": 2,
-      "cam_ranking": 13,
+      "cam_ranking": 14,
       "anecdote": "Ahh, a Pete Dye resort course. This place is great, challenging but fair, with two totally different nines. I believe you can stay at the hotel to play here, along with a few other reasonable ways to get onto this mostly private course.",
       "apple_maps": "https://maps.apple.com/?q=125%20Clubhouse%20Dr%2C%20Colorado%20Springs%2C%20CO%2080906",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=125%20Clubhouse%20Dr%2C%20Colorado%20Springs%2C%20CO%2080906"
@@ -362,7 +362,7 @@
       "has_video": false,
       "cost_level": null,
       "accessibility_level": 3,
-      "cam_ranking": 14,
+      "cam_ranking": 15,
       "anecdote": "Owned by the founder of RE/MAX, basically just for him and charity events. Don’t tell me it’s the most private course in Colorado. It’s pricey, but there are a bajillion charity events you can play in to get onto this course.",
       "apple_maps": "https://maps.apple.com/?q=7549%20Daniels%20Park%20Rd%2C%20Sedalia%2C%20CO%2080135",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=7549%20Daniels%20Park%20Rd%2C%20Sedalia%2C%20CO%2080135"
@@ -383,7 +383,7 @@
       "has_video": true,
       "cost_level": null,
       "accessibility_level": 5,
-      "cam_ranking": 15,
+      "cam_ranking": 16,
       "anecdote": "Denver Country Club is just cool. Old-school, right in the middle of the city, and way better than I expected the first time I played it. This is a nearly impossible one to get onto. The fact that I got to play it, film it, and do it fairly early in this whole journey is still kind of a surprise to me.",
       "apple_maps": "https://maps.apple.com/?q=1700%20E%201st%20Ave%2C%20Denver%2C%20CO%2080218",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=1700%20E%201st%20Ave%2C%20Denver%2C%20CO%2080218"
@@ -404,7 +404,7 @@
       "has_video": true,
       "cost_level": null,
       "accessibility_level": 3,
-      "cam_ranking": 16,
+      "cam_ranking": 17,
       "anecdote": "This place reminds me a lot of the East Course at The Broadmoor. I need to get out here again soon.",
       "apple_maps": "https://maps.apple.com/?q=15707%20W%2026th%20Ave%2C%20Golden%2C%20CO%2080401",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=15707%20W%2026th%20Ave%2C%20Golden%2C%20CO%2080401"
@@ -425,7 +425,7 @@
       "has_video": false,
       "cost_level": 4,
       "accessibility_level": 1,
-      "cam_ranking": 17,
+      "cam_ranking": 18,
       "anecdote": "This is the only course where I’ve made two eagles in one round, and in a professional tournament at that. I freaking love this course. The steakhouse on property is also my favorite steakhouse in the state. This will likely be my only food recommendation",
       "apple_maps": "https://maps.apple.com/?q=1239%20Keystone%20Ranch%20Rd%2C%20Keystone%2C%20CO%2080435",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=1239%20Keystone%20Ranch%20Rd%2C%20Keystone%2C%20CO%2080435"
@@ -446,7 +446,7 @@
       "has_video": true,
       "cost_level": 5,
       "accessibility_level": 2,
-      "cam_ranking": 18,
+      "cam_ranking": 19,
       "anecdote": "Red Sky Fazio is just really damn good. It’s a little more polished and straightforward than the Norman course, but still feels like proper mountain golf without getting stupid. It’s private, but resort guests can get access, which makes it way more realistic to play than most clubs at this level.",
       "apple_maps": "https://maps.apple.com/?q=376%20Red%20Sky%20Rd%2C%20Wolcott%2C%20CO%2081655",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=376%20Red%20Sky%20Rd%2C%20Wolcott%2C%20CO%2081655"
@@ -467,7 +467,7 @@
       "has_video": true,
       "cost_level": 2,
       "accessibility_level": 1,
-      "cam_ranking": 19,
+      "cam_ranking": 20,
       "anecdote": "The best golf deal in the state, the best public course on this side of the Rockies, and another Pete Dye. Such a good golf course. I’ll always play here if I get the chance.",
       "apple_maps": "https://maps.apple.com/?q=13300%20Riverdale%20Rd%2C%20Brighton%2C%20CO%2080602",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=13300%20Riverdale%20Rd%2C%20Brighton%2C%20CO%2080602"
@@ -488,7 +488,7 @@
       "has_video": true,
       "cost_level": 2,
       "accessibility_level": 1,
-      "cam_ranking": 20,
+      "cam_ranking": 21,
       "anecdote": "I work here! This has always been, and will always be, one of my favorite courses. Designed by Tom Doak. Come play it, and take a caddie.",
       "apple_maps": "https://maps.apple.com/?q=10300%20E%20Golfers%20Way%2C%20Aurora%2C%20CO%2080010",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=10300%20E%20Golfers%20Way%2C%20Aurora%2C%20CO%2080010"
@@ -509,7 +509,7 @@
       "has_video": true,
       "cost_level": 4,
       "accessibility_level": 1,
-      "cam_ranking": 21,
+      "cam_ranking": 22,
       "anecdote": "The longest golf course in North America. If you play the right tees, this place is a lot of fun. I wouldn’t want to play it every day, but a couple of times a year is a must.",
       "apple_maps": "https://maps.apple.com/?q=1775%20RainDance%20National%20Dr%2C%20Windsor%2C%20CO%2080550",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=1775%20RainDance%20National%20Dr%2C%20Windsor%2C%20CO%2080550"
@@ -530,7 +530,7 @@
       "has_video": true,
       "cost_level": null,
       "accessibility_level": 5,
-      "cam_ranking": 22,
+      "cam_ranking": 23,
       "anecdote": "This place is really hard, and it’s hosted a PGA Championship. Incredibly private, and there are very few chances you’ll ever get to play here, even as a pro.",
       "apple_maps": "https://maps.apple.com/?q=17%20Fairway%20Ln%2C%20Littleton%2C%20CO%2080123",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=17%20Fairway%20Ln%2C%20Littleton%2C%20CO%2080123"
@@ -551,7 +551,7 @@
       "has_video": true,
       "cost_level": null,
       "accessibility_level": 3,
-      "cam_ranking": 23,
+      "cam_ranking": 24,
       "anecdote": "I keep saying I hate Jack courses, but this is another one that I love. It kind of feels like Walnut Creek, which is probably part of why I like it so much.",
       "apple_maps": "https://maps.apple.com/?q=9742%20S%20Meridian%20Blvd%2C%20Englewood%2C%20CO%2080112",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=9742%20S%20Meridian%20Blvd%2C%20Englewood%2C%20CO%2080112"
@@ -572,7 +572,7 @@
       "has_video": true,
       "cost_level": 3,
       "accessibility_level": 1,
-      "cam_ranking": 24,
+      "cam_ranking": 25,
       "anecdote": "This place is a beast. Probably one of the best municipal courses in the state.",
       "apple_maps": "https://maps.apple.com/?q=10555%20Westmoor%20Dr%2C%20Westminster%2C%20CO%2080021",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=10555%20Westmoor%20Dr%2C%20Westminster%2C%20CO%2080021"
@@ -593,7 +593,7 @@
       "has_video": true,
       "cost_level": null,
       "accessibility_level": 3,
-      "cam_ranking": 25,
+      "cam_ranking": 26,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=6432%20Grand%20Tree%20Blvd%2C%20Timnath%2C%20CO%2080547",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=6432%20Grand%20Tree%20Blvd%2C%20Timnath%2C%20CO%2080547"
@@ -614,14 +614,14 @@
       "has_video": false,
       "cost_level": null,
       "accessibility_level": 3,
-      "cam_ranking": 26,
+      "cam_ranking": 27,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=16235%20W%20Belleview%20Ave%2C%20Morrison%2C%20CO%2080465",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=16235%20W%20Belleview%20Ave%2C%20Morrison%2C%20CO%2080465"
     },
     {
       "id": 30,
-      "name": "Cordillera, Club at - Summt Course",
+      "name": "Cordillera, Club at - Summit Course",
       "city": "Edwards",
       "region": "Mountain Area",
       "type": "Private",
@@ -635,7 +635,7 @@
       "has_video": false,
       "cost_level": null,
       "accessibility_level": 4,
-      "cam_ranking": 27,
+      "cam_ranking": 28,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=190%20Gore%20Trail%2C%20Edwards%2C%20CO%2081632",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=190%20Gore%20Trail%2C%20Edwards%2C%20CO%2081632"
@@ -656,7 +656,7 @@
       "has_video": false,
       "cost_level": 5,
       "accessibility_level": 1,
-      "cam_ranking": 28,
+      "cam_ranking": 29,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=6630%20Bear%20Dance%20Road%2C%20Larkspur%2C%20CO%2080118",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=6630%20Bear%20Dance%20Road%2C%20Larkspur%2C%20CO%2080118"
@@ -677,7 +677,7 @@
       "has_video": true,
       "cost_level": 3,
       "accessibility_level": 1,
-      "cam_ranking": 29,
+      "cam_ranking": 30,
       "anecdote": "This course is so good, it gives CommonGround vibes, but with way closer mountains.",
       "apple_maps": "https://maps.apple.com/?q=34855%20US-40%20East%2C%20Steamboat%20Springs%2C%20CO%2080487",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=34855%20US-40%20East%2C%20Steamboat%20Springs%2C%20CO%2080487"
@@ -698,7 +698,7 @@
       "has_video": true,
       "cost_level": 3,
       "accessibility_level": 1,
-      "cam_ranking": 151,
+      "cam_ranking": 159,
       "anecdote": "This “course” has sand greens, kind of. More like gravel. Sometimes, if you don’t have anything nice to say, it’s better to just say this course is… something. If you want to find it, you’ll have to use my map because it’s not on Google.",
       "apple_maps": "https://maps.apple.com/?q=1%20Mile%20W%20Dowdy%20Lake%20Rd%2C%20Red%20Feather%20Lakes%2C%20CO%2080545",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=1%20Mile%20W%20Dowdy%20Lake%20Rd%2C%20Red%20Feather%20Lakes%2C%20CO%2080545"
@@ -719,7 +719,7 @@
       "has_video": false,
       "cost_level": 2,
       "accessibility_level": 2,
-      "cam_ranking": 31,
+      "cam_ranking": 32,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=Bldg.%203170%2C%20Golf%20Course%20Road%2C%20USAF%20Academy%2C%20CO%2080840",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=Bldg.%203170%2C%20Golf%20Course%20Road%2C%20USAF%20Academy%2C%20CO%2080840"
@@ -740,7 +740,7 @@
       "has_video": true,
       "cost_level": null,
       "accessibility_level": 4,
-      "cam_ranking": 32,
+      "cam_ranking": 33,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=12201%20Morrison%20Rd%2C%20Denver%2C%20CO%2080228",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=12201%20Morrison%20Rd%2C%20Denver%2C%20CO%2080228"
@@ -761,7 +761,7 @@
       "has_video": true,
       "cost_level": 3,
       "accessibility_level": 1,
-      "cam_ranking": 33,
+      "cam_ranking": 34,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=4900%20Himalaya%20Road%2C%20Denver%2C%20CO%2080249",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=4900%20Himalaya%20Road%2C%20Denver%2C%20CO%2080249"
@@ -782,7 +782,7 @@
       "has_video": false,
       "cost_level": 2,
       "accessibility_level": 1,
-      "cam_ranking": 34,
+      "cam_ranking": 35,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=19255%20Royal%20Troon%20Dr%2C%20Monument%2C%20CO%2080132",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=19255%20Royal%20Troon%20Dr%2C%20Monument%2C%20CO%2080132"
@@ -803,7 +803,7 @@
       "has_video": true,
       "cost_level": null,
       "accessibility_level": 3,
-      "cam_ranking": 35,
+      "cam_ranking": 36,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=1920%20Country%20Club%20Rd%2C%20Fort%20Collins%2C%20CO%2080524",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=1920%20Country%20Club%20Rd%2C%20Fort%20Collins%2C%20CO%2080524"
@@ -824,7 +824,7 @@
       "has_video": true,
       "cost_level": null,
       "accessibility_level": 3,
-      "cam_ranking": 36,
+      "cam_ranking": 37,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=30671%20Clubhouse%20Lane%2C%20Evergreen%2C%20CO%2080439",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=30671%20Clubhouse%20Lane%2C%20Evergreen%2C%20CO%2080439"
@@ -845,7 +845,7 @@
       "has_video": false,
       "cost_level": 2,
       "accessibility_level": 1,
-      "cam_ranking": 37,
+      "cam_ranking": 38,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=1700%20S%20Old%20Tom%20Morris%20Rd%2C%20Aurora%2C%20CO%2080018",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=1700%20S%20Old%20Tom%20Morris%20Rd%2C%20Aurora%2C%20CO%2080018"
@@ -866,7 +866,7 @@
       "has_video": true,
       "cost_level": 3,
       "accessibility_level": 1,
-      "cam_ranking": 38,
+      "cam_ranking": 39,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=5749%20County%20Rd%2042%2C%20Johnstown%2C%20CO%2080534",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=5749%20County%20Rd%2042%2C%20Johnstown%2C%20CO%2080534"
@@ -887,7 +887,7 @@
       "has_video": false,
       "cost_level": 2,
       "accessibility_level": 1,
-      "cam_ranking": 39,
+      "cam_ranking": 40,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=2156%20Red%20Hawk%20Ridge%20Dr%2C%20Castle%20Rock%2C%20CO%2080109",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=2156%20Red%20Hawk%20Ridge%20Dr%2C%20Castle%20Rock%2C%20CO%2080109"
@@ -908,7 +908,7 @@
       "has_video": true,
       "cost_level": 4,
       "accessibility_level": 1,
-      "cam_ranking": 40,
+      "cam_ranking": 41,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=3050%20Illinois%20St%2C%20Golden%2C%20CO%2080401",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=3050%20Illinois%20St%2C%20Golden%2C%20CO%2080401"
@@ -929,7 +929,7 @@
       "has_video": false,
       "cost_level": null,
       "accessibility_level": 4,
-      "cam_ranking": 41,
+      "cam_ranking": 42,
       "anecdote": "This is not the BMW Championship course. This is the neighbor. Also designed by Jack, also very private, and I don’t really like it.",
       "apple_maps": "https://maps.apple.com/?q=6400%20Country%20Club%20Dr%2C%20Castle%20Rock%2C%20CO%2080108",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=6400%20Country%20Club%20Dr%2C%20Castle%20Rock%2C%20CO%2080108"
@@ -950,7 +950,7 @@
       "has_video": false,
       "cost_level": null,
       "accessibility_level": 3,
-      "cam_ranking": 42,
+      "cam_ranking": 43,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=7047%20Perry%20Park%20Blvd%2C%20Larkspur%2C%20CO%2080118",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=7047%20Perry%20Park%20Blvd%2C%20Larkspur%2C%20CO%2080118"
@@ -971,7 +971,7 @@
       "has_video": false,
       "cost_level": 2,
       "accessibility_level": 1,
-      "cam_ranking": 43,
+      "cam_ranking": 44,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=13410%20W.%20Morrison%20Rd%2C%20Lakewood%2C%20CO%2080228",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=13410%20W.%20Morrison%20Rd%2C%20Lakewood%2C%20CO%2080228"
@@ -992,7 +992,7 @@
       "has_video": true,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": 44,
+      "cam_ranking": 45,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=3501%20Telegraph%20Trail%2C%20Ca%C3%B1on%20City%2C%20CO%2081212",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=3501%20Telegraph%20Trail%2C%20Ca%C3%B1on%20City%2C%20CO%2081212"
@@ -1013,7 +1013,7 @@
       "has_video": false,
       "cost_level": 2,
       "accessibility_level": 1,
-      "cam_ranking": 45,
+      "cam_ranking": 46,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=13410%20W.%20Morrison%20Rd%2C%20Lakewood%2C%20CO%2080228",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=13410%20W.%20Morrison%20Rd%2C%20Lakewood%2C%20CO%2080228"
@@ -1034,7 +1034,7 @@
       "has_video": false,
       "cost_level": null,
       "accessibility_level": 2,
-      "cam_ranking": 46,
+      "cam_ranking": 47,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=4500%20Kissing%20Camels%20Dr%2C%20Colorado%20Springs%2C%20CO%2080904",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=4500%20Kissing%20Camels%20Dr%2C%20Colorado%20Springs%2C%20CO%2080904"
@@ -1055,7 +1055,7 @@
       "has_video": false,
       "cost_level": null,
       "accessibility_level": 2,
-      "cam_ranking": 47,
+      "cam_ranking": 48,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=4500%20Kissing%20Camels%20Dr%2C%20Colorado%20Springs%2C%20CO%2080904",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=4500%20Kissing%20Camels%20Dr%2C%20Colorado%20Springs%2C%20CO%2080904"
@@ -1076,7 +1076,7 @@
       "has_video": false,
       "cost_level": null,
       "accessibility_level": 2,
-      "cam_ranking": 48,
+      "cam_ranking": 49,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=4500%20Kissing%20Camels%20Dr%2C%20Colorado%20Springs%2C%20CO%2080904",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=4500%20Kissing%20Camels%20Dr%2C%20Colorado%20Springs%2C%20CO%2080904"
@@ -1097,7 +1097,7 @@
       "has_video": true,
       "cost_level": null,
       "accessibility_level": 3,
-      "cam_ranking": 49,
+      "cam_ranking": 50,
       "anecdote": "Basically a better Arrowhead. Do with that what you will.",
       "apple_maps": "https://maps.apple.com/?q=8285%20Dante%20Dr%2C%20Littleton%2C%20CO%2080125",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=8285%20Dante%20Dr%2C%20Littleton%2C%20CO%2080125"
@@ -1118,7 +1118,7 @@
       "has_video": true,
       "cost_level": 2,
       "accessibility_level": 1,
-      "cam_ranking": 50,
+      "cam_ranking": 51,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=23155%20E%20Heritage%20Parkway%2C%20Aurora%2C%20CO%2080016",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=23155%20E%20Heritage%20Parkway%2C%20Aurora%2C%20CO%2080016"
@@ -1139,7 +1139,7 @@
       "has_video": true,
       "cost_level": 3,
       "accessibility_level": 1,
-      "cam_ranking": 51,
+      "cam_ranking": 53,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=200%20Clubhouse%20Drive%2C%20Breckenridge%2C%20CO%2080424",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=200%20Clubhouse%20Drive%2C%20Breckenridge%2C%20CO%2080424"
@@ -1181,7 +1181,7 @@
       "has_video": false,
       "cost_level": 3,
       "accessibility_level": 1,
-      "cam_ranking": 53,
+      "cam_ranking": 54,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=800%20Eldorado%20Blvd%2C%20Broomfield%2C%20CO%2080021",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=800%20Eldorado%20Blvd%2C%20Broomfield%2C%20CO%2080021"
@@ -1202,7 +1202,7 @@
       "has_video": false,
       "cost_level": 3,
       "accessibility_level": 1,
-      "cam_ranking": 54,
+      "cam_ranking": 55,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=800%20Eldorado%20Blvd%2C%20Broomfield%2C%20CO%2080021",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=800%20Eldorado%20Blvd%2C%20Broomfield%2C%20CO%2080021"
@@ -1223,14 +1223,14 @@
       "has_video": true,
       "cost_level": null,
       "accessibility_level": 3,
-      "cam_ranking": 55,
+      "cam_ranking": 56,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=14601%20Country%20Club%20Dr%2C%20Centennial%2C%20CO%2080016",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=14601%20Country%20Club%20Dr%2C%20Centennial%2C%20CO%2080016"
     },
     {
       "id": 59,
-      "name": "Inverness Hotel Golf Club",
+      "name": "Inverness, The Club at",
       "city": "Englewood",
       "region": "Denver Area",
       "type": "Private",
@@ -1244,7 +1244,7 @@
       "has_video": true,
       "cost_level": 3,
       "accessibility_level": 2,
-      "cam_ranking": 56,
+      "cam_ranking": 57,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=200%20Inverness%20Dr%20W%2C%20Englewood%2C%20CO%2080112",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=200%20Inverness%20Dr%20W%2C%20Englewood%2C%20CO%2080112"
@@ -1265,7 +1265,7 @@
       "has_video": true,
       "cost_level": 2,
       "accessibility_level": 1,
-      "cam_ranking": 57,
+      "cam_ranking": 58,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=6300%20Highland%20Meadows%20Parkway%2C%20Windsor%2C%20CO%2080550",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=6300%20Highland%20Meadows%20Parkway%2C%20Windsor%2C%20CO%2080550"
@@ -1286,7 +1286,7 @@
       "has_video": true,
       "cost_level": null,
       "accessibility_level": 3,
-      "cam_ranking": 58,
+      "cam_ranking": 59,
       "anecdote": "This place kind of reminds me of Murphy Creek, just private. They have charity events here basically every Monday, so if you really want to play it, you probably can.",
       "apple_maps": "https://maps.apple.com/?q=7777%20S%20Country%20Club%20Pkwy%2C%20Aurora%2C%20CO%2080016",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=7777%20S%20Country%20Club%20Pkwy%2C%20Aurora%2C%20CO%2080016"
@@ -1307,7 +1307,7 @@
       "has_video": false,
       "cost_level": 4,
       "accessibility_level": 1,
-      "cam_ranking": 59,
+      "cam_ranking": 60,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=1414%20Castle%20Pines%20Pkwy%2C%20Castle%20Rock%2C%20CO%2080108",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=1414%20Castle%20Pines%20Pkwy%2C%20Castle%20Rock%2C%20CO%2080108"
@@ -1328,7 +1328,7 @@
       "has_video": false,
       "cost_level": 3,
       "accessibility_level": 1,
-      "cam_ranking": 60,
+      "cam_ranking": 61,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=2700%20Vista%20Pkwy%2C%20Erie%2C%20CO%2080516",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=2700%20Vista%20Pkwy%2C%20Erie%2C%20CO%2080516"
@@ -1349,7 +1349,7 @@
       "has_video": true,
       "cost_level": 1,
       "accessibility_level": 2,
-      "cam_ranking": 61,
+      "cam_ranking": 62,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=7800%20Titus%20Blvd%2C%20Fort%20Carson%2C%20CO%2080913",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=7800%20Titus%20Blvd%2C%20Fort%20Carson%2C%20CO%2080913"
@@ -1370,7 +1370,7 @@
       "has_video": false,
       "cost_level": 2,
       "accessibility_level": 1,
-      "cam_ranking": 62,
+      "cam_ranking": 63,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=5540%20CO-12%2C%20La%20Veta%2C%20CO%2081055",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=5540%20CO-12%2C%20La%20Veta%2C%20CO%2081055"
@@ -1391,7 +1391,7 @@
       "has_video": false,
       "cost_level": 5,
       "accessibility_level": 1,
-      "cam_ranking": 63,
+      "cam_ranking": 64,
       "anecdote": "This is basically the Margaritaville of golf courses. Do with that what you will. It’s not subtle.",
       "apple_maps": "https://maps.apple.com/?q=10850%20W.%20Sundown%20Trail%2C%20Littleton%2C%20CO%2080125",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=10850%20W.%20Sundown%20Trail%2C%20Littleton%2C%20CO%2080125"
@@ -1412,7 +1412,7 @@
       "has_video": true,
       "cost_level": null,
       "accessibility_level": 3,
-      "cam_ranking": 64,
+      "cam_ranking": 65,
       "anecdote": "Probably the most surprising course of this whole journey. I did not expect Pueblo Country Club to be this good, and I still think it has the best greens in Colorado.",
       "apple_maps": "https://maps.apple.com/?q=3200%208th%20Ave%2C%20Pueblo%2C%20CO%2081008",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=3200%208th%20Ave%2C%20Pueblo%2C%20CO%2081008"
@@ -1433,14 +1433,14 @@
       "has_video": true,
       "cost_level": 2,
       "accessibility_level": 1,
-      "cam_ranking": 65,
+      "cam_ranking": 66,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=9808%20Sunningdale%20Blvd%2C%20Lone%20Tree%2C%20CO%2080124",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=9808%20Sunningdale%20Blvd%2C%20Lone%20Tree%2C%20CO%2080124"
     },
     {
       "id": 69,
-      "name": "Boomerang Golf Links",
+      "name": "Boomerang Links",
       "city": "Greeley",
       "region": "Front Range North",
       "type": "Public",
@@ -1454,7 +1454,7 @@
       "has_video": false,
       "cost_level": 2,
       "accessibility_level": 1,
-      "cam_ranking": 66,
+      "cam_ranking": 67,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=7309%20W%204th%20St%20Greeley%2C%20CO%2080634",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=7309%20W%204th%20St%20Greeley%2C%20CO%2080634"
@@ -1475,7 +1475,7 @@
       "has_video": false,
       "cost_level": 3,
       "accessibility_level": 1,
-      "cam_ranking": 67,
+      "cam_ranking": 68,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=10801%20Legacy%20Ridge%20Pkwy%2C%20Westminster%2C%20CO%2080031",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=10801%20Legacy%20Ridge%20Pkwy%2C%20Westminster%2C%20CO%2080031"
@@ -1496,7 +1496,7 @@
       "has_video": true,
       "cost_level": 2,
       "accessibility_level": 1,
-      "cam_ranking": 68,
+      "cam_ranking": 69,
       "anecdote": "Probably the biggest hidden gem in Denver golf. It’s a Donald Ross, I’ve played this place a couple hundred times, and it was also my first big-boy job in golf. I’ll always have a soft spot for Wellshire.",
       "apple_maps": "https://maps.apple.com/?q=3900%20E%20Dartmouth%20Ave%2C%20Denver%2C%20CO%2080210",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=3900%20E%20Dartmouth%20Ave%2C%20Denver%2C%20CO%2080210"
@@ -1517,7 +1517,7 @@
       "has_video": true,
       "cost_level": null,
       "accessibility_level": 3,
-      "cam_ranking": 69,
+      "cam_ranking": 70,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=6900%20N%20Pinery%20Pkwy%2C%20Parker%2C%20CO%2080134",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=6900%20N%20Pinery%20Pkwy%2C%20Parker%2C%20CO%2080134"
@@ -1538,7 +1538,7 @@
       "has_video": true,
       "cost_level": null,
       "accessibility_level": 3,
-      "cam_ranking": 70,
+      "cam_ranking": 71,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=6900%20N%20Pinery%20Pkwy%2C%20Parker%2C%20CO%2080134",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=6900%20N%20Pinery%20Pkwy%2C%20Parker%2C%20CO%2080134"
@@ -1559,7 +1559,7 @@
       "has_video": false,
       "cost_level": 2,
       "accessibility_level": 1,
-      "cam_ranking": 71,
+      "cam_ranking": 72,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=2000%20Ute%20Creek%20Dr%2C%20Longmont%2C%20CO%2080504",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=2000%20Ute%20Creek%20Dr%2C%20Longmont%2C%20CO%2080504"
@@ -1580,7 +1580,7 @@
       "has_video": false,
       "cost_level": null,
       "accessibility_level": 3,
-      "cam_ranking": 72,
+      "cam_ranking": 73,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=3333%20Templeton%20Gap%20Rd%2C%20Colorado%20Springs%2C%20CO%2080907",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=3333%20Templeton%20Gap%20Rd%2C%20Colorado%20Springs%2C%20CO%2080907"
@@ -1601,14 +1601,14 @@
       "has_video": false,
       "cost_level": 3,
       "accessibility_level": 1,
-      "cam_ranking": 73,
+      "cam_ranking": 74,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=7301%20W%20Bowles%20Ave%2C%20Littleton%2C%20CO%2080123",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=7301%20W%20Bowles%20Ave%2C%20Littleton%2C%20CO%2080123"
     },
     {
       "id": 77,
-      "name": "Highlands Ranch Golf Club",
+      "name": "University of Denver Golf Club at Highlands Ranch",
       "city": "Highlands Ranch",
       "region": "Denver Area",
       "type": "Public",
@@ -1622,7 +1622,7 @@
       "has_video": false,
       "cost_level": 2,
       "accessibility_level": 1,
-      "cam_ranking": 74,
+      "cam_ranking": 75,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=9000%20Creekside%20Way%2C%20Highlands%20Ranch%2C%20CO%2080129",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=9000%20Creekside%20Way%2C%20Highlands%20Ranch%2C%20CO%2080129"
@@ -1643,7 +1643,7 @@
       "has_video": true,
       "cost_level": 2,
       "accessibility_level": 1,
-      "cam_ranking": 75,
+      "cam_ranking": 76,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=331%20Players%20Club%20Dr%2C%20Castle%20Rock%2C%20CO%2080104",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=331%20Players%20Club%20Dr%2C%20Castle%20Rock%2C%20CO%2080104"
@@ -1664,7 +1664,7 @@
       "has_video": false,
       "cost_level": 2,
       "accessibility_level": 1,
-      "cam_ranking": 76,
+      "cam_ranking": 77,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=13555%20Washington%20St%2C%20Thornton%2C%20CO%2080241",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=13555%20Washington%20St%2C%20Thornton%2C%20CO%2080241"
@@ -1685,7 +1685,7 @@
       "has_video": false,
       "cost_level": 2,
       "accessibility_level": 1,
-      "cam_ranking": 77,
+      "cam_ranking": 78,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=8455%20Heritage%20Dr%2C%20Thornton%2C%20CO%2080602",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=8455%20Heritage%20Dr%2C%20Thornton%2C%20CO%2080602"
@@ -1706,7 +1706,7 @@
       "has_video": true,
       "cost_level": 2,
       "accessibility_level": 1,
-      "cam_ranking": 78,
+      "cam_ranking": 79,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=21705%20E%20Arapahoe%20Rd%2C%20Aurora%2C%20CO%2080016",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=21705%20E%20Arapahoe%20Rd%2C%20Aurora%2C%20CO%2080016"
@@ -1727,7 +1727,7 @@
       "has_video": true,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": 79,
+      "cam_ranking": 80,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=7900%20S%20Colorado%20Blvd%2C%20Centennial%2C%20CO%2080122",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=7900%20S%20Colorado%20Blvd%2C%20Centennial%2C%20CO%2080122"
@@ -1748,7 +1748,7 @@
       "has_video": true,
       "cost_level": 2,
       "accessibility_level": 1,
-      "cam_ranking": 80,
+      "cam_ranking": 81,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=8631%20Frontier%20St%2C%20Firestone%2C%20CO%2080504",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=8631%20Frontier%20St%2C%20Firestone%2C%20CO%2080504"
@@ -1769,7 +1769,7 @@
       "has_video": true,
       "cost_level": 2,
       "accessibility_level": 1,
-      "cam_ranking": 81,
+      "cam_ranking": 82,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=4380%20W%20144th%20Ave%2C%20Broomfield%2C%20CO%2080020",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=4380%20W%20144th%20Ave%2C%20Broomfield%2C%20CO%2080020"
@@ -1790,7 +1790,7 @@
       "has_video": true,
       "cost_level": 2,
       "accessibility_level": 1,
-      "cam_ranking": 82,
+      "cam_ranking": 83,
       "anecdote": "Worked and taught here for about six months before moving to CommonGround. Fun track, sick Denver views, and surprisingly decent food. Good luck getting a tee time.",
       "apple_maps": "https://maps.apple.com/?q=3181%20E%2023rd%20Ave%2C%20Denver%2C%20CO%2080205",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=3181%20E%2023rd%20Ave%2C%20Denver%2C%20CO%2080205"
@@ -1811,7 +1811,7 @@
       "has_video": true,
       "cost_level": null,
       "accessibility_level": 3,
-      "cam_ranking": 83,
+      "cam_ranking": 84,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=5416%20Vardon%20Way%2C%20Fort%20Collins%2C%20CO%2080528",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=5416%20Vardon%20Way%2C%20Fort%20Collins%2C%20CO%2080528"
@@ -1832,7 +1832,7 @@
       "has_video": true,
       "cost_level": null,
       "accessibility_level": 3,
-      "cam_ranking": 84,
+      "cam_ranking": 85,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=37661%20County%20Road%2039%2C%20Eaton%2C%20CO%2080615",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=37661%20County%20Road%2039%2C%20Eaton%2C%20CO%2080615"
@@ -1853,7 +1853,7 @@
       "has_video": true,
       "cost_level": null,
       "accessibility_level": 3,
-      "cam_ranking": 85,
+      "cam_ranking": 86,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=4500%20W%2010th%20St%2C%20Greeley%2C%20CO%2080634",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=4500%20W%2010th%20St%2C%20Greeley%2C%20CO%2080634"
@@ -1874,7 +1874,7 @@
       "has_video": true,
       "cost_level": null,
       "accessibility_level": 3,
-      "cam_ranking": 86,
+      "cam_ranking": 87,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=11887%20Tejon%20St%2C%20Westminster%2C%20CO%2080234",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=11887%20Tejon%20St%2C%20Westminster%2C%20CO%2080234"
@@ -1895,7 +1895,7 @@
       "has_video": true,
       "cost_level": null,
       "accessibility_level": 3,
-      "cam_ranking": 87,
+      "cam_ranking": 88,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=6255%20W%20Quincy%20Ave%2C%20Denver%2C%20CO%2080235",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=6255%20W%20Quincy%20Ave%2C%20Denver%2C%20CO%2080235"
@@ -1916,7 +1916,7 @@
       "has_video": true,
       "cost_level": 2,
       "accessibility_level": 1,
-      "cam_ranking": 88,
+      "cam_ranking": 89,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=15700%20E%20112th%20Ave%2C%20Commerce%20City%2C%20CO%2080022",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=15700%20E%20112th%20Ave%2C%20Commerce%20City%2C%20CO%2080022"
@@ -1937,7 +1937,7 @@
       "has_video": false,
       "cost_level": 3,
       "accessibility_level": 1,
-      "cam_ranking": 89,
+      "cam_ranking": 90,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=1620%20Pelican%20Lakes%20Point%2C%20Windsor%2C%20CO%2080550",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=1620%20Pelican%20Lakes%20Point%2C%20Windsor%2C%20CO%2080550"
@@ -1958,7 +1958,7 @@
       "has_video": false,
       "cost_level": 3,
       "accessibility_level": 1,
-      "cam_ranking": 90,
+      "cam_ranking": 91,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=0050%20Lime%20Park%20Dr%2C%20Eagle%2C%20CO%2081631",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=0050%20Lime%20Park%20Dr%2C%20Eagle%2C%20CO%2081631"
@@ -1979,7 +1979,7 @@
       "has_video": false,
       "cost_level": 2,
       "accessibility_level": 1,
-      "cam_ranking": 91,
+      "cam_ranking": 92,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=701%20Clubhouse%20Dr%2C%20Loveland%2C%20CO%2080537",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=701%20Clubhouse%20Dr%2C%20Loveland%2C%20CO%2080537"
@@ -2000,7 +2000,7 @@
       "has_video": true,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": 92,
+      "cam_ranking": 94,
       "anecdote": "I passed my PAT here, so I’ll always have a soft spot for it. It’s also my favorite regulation course in Colorado under 6,500 yards. Yes, I know that’s very specific.",
       "apple_maps": "https://maps.apple.com/?q=222%20Clubhouse%20Dr%2C%20Fort%20Lupton%2C%20CO%2080621",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=222%20Clubhouse%20Dr%2C%20Fort%20Lupton%2C%20CO%2080621"
@@ -2021,7 +2021,7 @@
       "has_video": false,
       "cost_level": 2,
       "accessibility_level": 1,
-      "cam_ranking": 93,
+      "cam_ranking": 95,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=9650%20Antler%20Creek%20Drive%2C%20Falcon%2C%20CO%2080831",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=9650%20Antler%20Creek%20Drive%2C%20Falcon%2C%20CO%2080831"
@@ -2042,7 +2042,7 @@
       "has_video": true,
       "cost_level": 2,
       "accessibility_level": 1,
-      "cam_ranking": 94,
+      "cam_ranking": 96,
       "anecdote": "I’m not allowed to say anything bad about this course. Fortunately, I actually like it. It’s just very far away.",
       "apple_maps": "https://maps.apple.com/?q=42350%20County%20Rd%2017/21%2C%20Elizabeth%2C%20CO%2080107",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=42350%20County%20Rd%2017/21%2C%20Elizabeth%2C%20CO%2080107"
@@ -2063,7 +2063,7 @@
       "has_video": true,
       "cost_level": 2,
       "accessibility_level": 1,
-      "cam_ranking": 95,
+      "cam_ranking": 97,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=585%20W%20Dillon%20Rd%2C%20Louisville%2C%20CO%2080027",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=585%20W%20Dillon%20Rd%2C%20Louisville%2C%20CO%2080027"
@@ -2084,7 +2084,7 @@
       "has_video": false,
       "cost_level": 3,
       "accessibility_level": 1,
-      "cam_ranking": 96,
+      "cam_ranking": 98,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=1620%20Pelican%20Lakes%20Point%2C%20Windsor%2C%20CO%2080550",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=1620%20Pelican%20Lakes%20Point%2C%20Windsor%2C%20CO%2080550"
@@ -2105,7 +2105,7 @@
       "has_video": true,
       "cost_level": null,
       "accessibility_level": 3,
-      "cam_ranking": 97,
+      "cam_ranking": 99,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=6900%20N%20Pinery%20Pkwy%2C%20Parker%2C%20CO%2080134",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=6900%20N%20Pinery%20Pkwy%2C%20Parker%2C%20CO%2080134"
@@ -2126,7 +2126,7 @@
       "has_video": true,
       "cost_level": null,
       "accessibility_level": 3,
-      "cam_ranking": 98,
+      "cam_ranking": 100,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=6255%20W%20Quincy%20Ave%2C%20Denver%2C%20CO%2080235",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=6255%20W%20Quincy%20Ave%2C%20Denver%2C%20CO%2080235"
@@ -2147,7 +2147,7 @@
       "has_video": true,
       "cost_level": 2,
       "accessibility_level": 2,
-      "cam_ranking": 99,
+      "cam_ranking": 102,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=Bldg.%203170%2C%20Golf%20Course%20Road%2C%20USAF%20Academy%2C%20CO%2080840",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=Bldg.%203170%2C%20Golf%20Course%20Road%2C%20USAF%20Academy%2C%20CO%2080840"
@@ -2168,7 +2168,7 @@
       "has_video": true,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": 100,
+      "cam_ranking": 103,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=13521%20E%20Iliff%20Ave%2C%20Aurora%2C%20CO%2080014",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=13521%20E%20Iliff%20Ave%2C%20Aurora%2C%20CO%2080014"
@@ -2189,7 +2189,7 @@
       "has_video": true,
       "cost_level": null,
       "accessibility_level": 3,
-      "cam_ranking": 101,
+      "cam_ranking": 104,
       "anecdote": "This is a private par-3 course, which is only difficult to play because how the hell do you get onto a private par-3 course? That’s basically the whole challenge.",
       "apple_maps": "https://maps.apple.com/?q=1489%20E%20Easter%20Ave%2C%20Centennial%2C%20CO%2080122",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=1489%20E%20Easter%20Ave%2C%20Centennial%2C%20CO%2080122"
@@ -2210,7 +2210,7 @@
       "has_video": false,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": 102,
+      "cam_ranking": 105,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=10500%20E%20Hampden%20Ave%2C%20Denver%2C%20CO%2080014",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=10500%20E%20Hampden%20Ave%2C%20Denver%2C%20CO%2080014"
@@ -2231,7 +2231,7 @@
       "has_video": false,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": 103,
+      "cam_ranking": 106,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=900%20E%20Espanola%20St%2C%20Colorado%20Springs%2C%20CO%2080907",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=900%20E%20Espanola%20St%2C%20Colorado%20Springs%2C%20CO%2080907"
@@ -2252,7 +2252,7 @@
       "has_video": false,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": 104,
+      "cam_ranking": 107,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=900%20E%20Espanola%20St%2C%20Colorado%20Springs%2C%20CO%2080907",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=900%20E%20Espanola%20St%2C%20Colorado%20Springs%2C%20CO%2080907"
@@ -2273,7 +2273,7 @@
       "has_video": false,
       "cost_level": 2,
       "accessibility_level": 1,
-      "cam_ranking": 105,
+      "cam_ranking": 108,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=7555%20Wadsworth%20Blvd%2C%20Arvada%2C%20CO%2080003",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=7555%20Wadsworth%20Blvd%2C%20Arvada%2C%20CO%2080003"
@@ -2294,7 +2294,7 @@
       "has_video": false,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": 106,
+      "cam_ranking": 109,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=17586%20County%20Road%20T5%2C%20Fort%20Morgan%2C%20CO%2080701",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=17586%20County%20Road%20T5%2C%20Fort%20Morgan%2C%20CO%2080701"
@@ -2315,7 +2315,7 @@
       "has_video": false,
       "cost_level": 2,
       "accessibility_level": 1,
-      "cam_ranking": 107,
+      "cam_ranking": 112,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=9850%20Divot%20Trail%2C%20Colorado%20Springs%2C%20CO%2080920",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=9850%20Divot%20Trail%2C%20Colorado%20Springs%2C%20CO%2080920"
@@ -2336,7 +2336,7 @@
       "has_video": false,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": 108,
+      "cam_ranking": 113,
       "anecdote": "What the hell is this place? This course is chaos. I need to go back.",
       "apple_maps": "https://maps.apple.com/?q=2100%20Country%20Club%20Pkwy%2C%20Milliken%2C%20CO%2080543",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=2100%20Country%20Club%20Pkwy%2C%20Milliken%2C%20CO%2080543"
@@ -2357,7 +2357,7 @@
       "has_video": false,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": 110,
+      "cam_ranking": 115,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=1801%20S%20Huron%20St%2C%20Denver%2C%20CO%2080223",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=1801%20S%20Huron%20St%2C%20Denver%2C%20CO%2080223"
@@ -2378,7 +2378,7 @@
       "has_video": false,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": 111,
+      "cam_ranking": 116,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=251%20S%20McCulloch%20Blvd%2C%20Pueblo%20West%2C%20CO%2081007",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=251%20S%20McCulloch%20Blvd%2C%20Pueblo%20West%2C%20CO%2081007"
@@ -2399,7 +2399,7 @@
       "has_video": true,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": 112,
+      "cam_ranking": 117,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=5830%20Bella%20Rosa%20Parkway%2C%20Frederick%2C%20CO%2080504",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=5830%20Bella%20Rosa%20Parkway%2C%20Frederick%2C%20CO%2080504"
@@ -2420,7 +2420,7 @@
       "has_video": true,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": 113,
+      "cam_ranking": 118,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=3609%20S%20Dawson%20St%2C%20Aurora%2C%20CO%2080014",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=3609%20S%20Dawson%20St%2C%20Aurora%2C%20CO%2080014"
@@ -2441,7 +2441,7 @@
       "has_video": true,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": 114,
+      "cam_ranking": 119,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=1850%20Tuskegee%20Place%2C%20Colorado%20Springs%2C%20CO%2080915",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=1850%20Tuskegee%20Place%2C%20Colorado%20Springs%2C%20CO%2080915"
@@ -2462,7 +2462,7 @@
       "has_video": true,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": 115,
+      "cam_ranking": 120,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=28775%20Fairway%20Dr%2C%20Buena%20Vista%2C%20CO%2081211",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=28775%20Fairway%20Dr%2C%20Buena%20Vista%2C%20CO%2081211"
@@ -2483,7 +2483,7 @@
       "has_video": true,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": 116,
+      "cam_ranking": 121,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=50%20S.%20Peoria%20St%2C%20Aurora%2C%20CO%2080012",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=50%20S.%20Peoria%20St%2C%20Aurora%2C%20CO%2080012"
@@ -2504,7 +2504,7 @@
       "has_video": false,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": 118,
+      "cam_ranking": 123,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=100%20Shining%20Mountain%20Ln%2C%20Woodland%20Park%2C%20CO%2080863",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=100%20Shining%20Mountain%20Ln%2C%20Woodland%20Park%2C%20CO%2080863"
@@ -2525,7 +2525,7 @@
       "has_video": true,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": 119,
+      "cam_ranking": 124,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=5815%20E%20Gleneagles%20Village%20Pkwy%2C%20Highlands%20Ranch%2C%20CO%2080130",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=5815%20E%20Gleneagles%20Village%20Pkwy%2C%20Highlands%20Ranch%2C%20CO%2080130"
@@ -2546,7 +2546,7 @@
       "has_video": true,
       "cost_level": 2,
       "accessibility_level": 1,
-      "cam_ranking": 120,
+      "cam_ranking": 125,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=538%20Eagle%20Rd%2C%20Avon%2C%20CO%2081620",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=538%20Eagle%20Rd%2C%20Avon%2C%20CO%2081620"
@@ -2567,7 +2567,7 @@
       "has_video": true,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": 121,
+      "cam_ranking": 126,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=5800%20S%20Federal%20Blvd%2C%20Littleton%2C%20CO%2080123",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=5800%20S%20Federal%20Blvd%2C%20Littleton%2C%20CO%2080123"
@@ -2588,7 +2588,7 @@
       "has_video": false,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": 122,
+      "cam_ranking": 127,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=10500%20E%20Hampden%20Ave%2C%20Denver%2C%20CO%2080014",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=10500%20E%20Hampden%20Ave%2C%20Denver%2C%20CO%2080014"
@@ -2609,7 +2609,7 @@
       "has_video": true,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": 123,
+      "cam_ranking": 128,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=10500%20E%20Hampden%20Ave%2C%20Denver%2C%20CO%2080014",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=10500%20E%20Hampden%20Ave%2C%20Denver%2C%20CO%2080014"
@@ -2630,14 +2630,14 @@
       "has_video": true,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": 124,
+      "cam_ranking": 129,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=6901%20S%20Peoria%20St%2C%20Dove%20Valley%2C%20CO%2080112",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=6901%20S%20Peoria%20St%2C%20Dove%20Valley%2C%20CO%2080112"
     },
     {
       "id": 126,
-      "name": "Foothils Executive 9",
+      "name": "Foothills Executive 9",
       "city": "Denver",
       "region": "Denver Area",
       "type": "Public",
@@ -2651,7 +2651,7 @@
       "has_video": true,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": 125,
+      "cam_ranking": 130,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=3901%20S%20Carr%20St%2C%20Denver%2C%20CO%2080235",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=3901%20S%20Carr%20St%2C%20Denver%2C%20CO%2080235"
@@ -2672,7 +2672,7 @@
       "has_video": false,
       "cost_level": null,
       "accessibility_level": 3,
-      "cam_ranking": 126,
+      "cam_ranking": 131,
       "anecdote": "It’s a golf course in Woodmoor. I’ve played it. Is Woodmoor a city, or is that just the name? Its private.",
       "apple_maps": "https://maps.apple.com/?q=18945%20Pebble%20Beach%20Way%2C%20Monument%2C%20CO%2080132",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=18945%20Pebble%20Beach%20Way%2C%20Monument%2C%20CO%2080132"
@@ -2693,7 +2693,7 @@
       "has_video": true,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": 127,
+      "cam_ranking": 132,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=2808%20NE%20Frontage%20Rd%2C%20Fort%20Collins%2C%20CO%2080524",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=2808%20NE%20Frontage%20Rd%2C%20Fort%20Collins%2C%20CO%2080524"
@@ -2714,7 +2714,7 @@
       "has_video": true,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": 128,
+      "cam_ranking": 133,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=2101%20W%20Oxford%20Ave%2C%20Englewood%2C%20CO%2080110",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=2101%20W%20Oxford%20Ave%2C%20Englewood%2C%20CO%2080110"
@@ -2735,7 +2735,7 @@
       "has_video": false,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": 129,
+      "cam_ranking": 134,
       "anecdote": "This place was kind of my humble beginning in golf. I hustled lessons on the driving range, and on slow days, if I couldn’t get a tee time, I’d go DoorDash. I learned a lot here, played it dozens of times, and I’m probably good on ever playing it again. It’ll always mean something to me, even if the golf itself is pretty mid.",
       "apple_maps": "https://maps.apple.com/?q=610%20S%20Chelton%20Rd%2C%20Colorado%20Springs%2C%20CO%2080910",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=610%20S%20Chelton%20Rd%2C%20Colorado%20Springs%2C%20CO%2080910"
@@ -2756,7 +2756,7 @@
       "has_video": true,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": 130,
+      "cam_ranking": 135,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=2888%20S%20Heather%20Gardens%20Way%2C%20Aurora%2C%20CO%2080014",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=2888%20S%20Heather%20Gardens%20Way%2C%20Aurora%2C%20CO%2080014"
@@ -2777,7 +2777,7 @@
       "has_video": true,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": 131,
+      "cam_ranking": 137,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=43355%20County%20Rd%2030%20Fleming%20CO%2080728",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=43355%20County%20Rd%2030%20Fleming%20CO%2080728"
@@ -2798,7 +2798,7 @@
       "has_video": true,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": 132,
+      "cam_ranking": 138,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=404%20Grant%20St%2C%20Salida%2C%20CO%2081201",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=404%20Grant%20St%2C%20Salida%2C%20CO%2081201"
@@ -2819,7 +2819,7 @@
       "has_video": false,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": 133,
+      "cam_ranking": 139,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=1415%20Franklin%20D%20Azar%20Dr%2C%20Trinidad%2C%20CO%2081082",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=1415%20Franklin%20D%20Azar%20Dr%2C%20Trinidad%2C%20CO%2081082"
@@ -2840,7 +2840,7 @@
       "has_video": false,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": 134,
+      "cam_ranking": 140,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=597%20S%20Clinton%20St%2C%20Denver%2C%20CO%2080247",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=597%20S%20Clinton%20St%2C%20Denver%2C%20CO%2080247"
@@ -2861,7 +2861,7 @@
       "has_video": true,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": 136,
+      "cam_ranking": 142,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=67581%20County%20Road%20T%2C%20Crestone%2C%20CO%2081131",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=67581%20County%20Road%20T%2C%20Crestone%2C%20CO%2081131"
@@ -2882,7 +2882,7 @@
       "has_video": true,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": 137,
+      "cam_ranking": 143,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=50771%20State%20Road%2071%2C%20Limon%2C%20CO%2080828",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=50771%20State%20Road%2071%2C%20Limon%2C%20CO%2080828"
@@ -2903,7 +2903,7 @@
       "has_video": true,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": 138,
+      "cam_ranking": 144,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=16820%20Co%20Rd%205%2C%20Flagler%2C%20CO%2080815",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=16820%20Co%20Rd%205%2C%20Flagler%2C%20CO%2080815"
@@ -2924,7 +2924,7 @@
       "has_video": true,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": 139,
+      "cam_ranking": 145,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=1399%20Co%20Rd%20502%2C%20Walsenburg%2C%20CO%2081089",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=1399%20Co%20Rd%20502%2C%20Walsenburg%2C%20CO%2081089"
@@ -2945,7 +2945,7 @@
       "has_video": true,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": 140,
+      "cam_ranking": 147,
       "anecdote": "I’m pretty open about the fact that I don’t like this place. People love it, I get why, and the setting is obviously cool. The actual golf just does absolutely nothing for me.",
       "apple_maps": "https://maps.apple.com/?q=29614%20Upper%20Bear%20Creek%20Rd%2C%20Evergreen%2C%20CO%2080439",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=29614%20Upper%20Bear%20Creek%20Rd%2C%20Evergreen%2C%20CO%2080439"
@@ -2966,7 +2966,7 @@
       "has_video": true,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": 141,
+      "cam_ranking": 148,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=2101%20W%20Oxford%20Ave%2C%20Englewood%2C%20CO%2080110",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=2101%20W%20Oxford%20Ave%2C%20Englewood%2C%20CO%2080110"
@@ -2987,7 +2987,7 @@
       "has_video": true,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": 142,
+      "cam_ranking": 149,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=415%20E%20Carnahan%20St%2C%20Holyoke%2C%20CO%2080734",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=415%20E%20Carnahan%20St%2C%20Holyoke%2C%20CO%2080734"
@@ -3008,7 +3008,7 @@
       "has_video": true,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": 143,
+      "cam_ranking": 150,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=7900%20S%20Colorado%20Blvd%2C%20Centennial%2C%20CO%2080122",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=7900%20S%20Colorado%20Blvd%2C%20Centennial%2C%20CO%2080122"
@@ -3029,7 +3029,7 @@
       "has_video": true,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": 144,
+      "cam_ranking": 152,
       "anecdote": "When I used to live in the Springs, I played here all the time. Fun little spot to grind on your wedges, best greens on a par 3 course.",
       "apple_maps": "https://maps.apple.com/?q=1850%20Tuskegee%20Place%2C%20Colorado%20Springs%2C%20CO%2080915",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=1850%20Tuskegee%20Place%2C%20Colorado%20Springs%2C%20CO%2080915"
@@ -3050,7 +3050,7 @@
       "has_video": true,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": 145,
+      "cam_ranking": 153,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=10300%20E%20Golfers%20Way%2C%20Aurora%2C%20CO%2080010",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=10300%20E%20Golfers%20Way%2C%20Aurora%2C%20CO%2080010"
@@ -3071,7 +3071,7 @@
       "has_video": true,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": 147,
+      "cam_ranking": 155,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=9650%20Sheridan%20Boulevard%2C%20Westminster%2C%20CO%2080031",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=9650%20Sheridan%20Boulevard%2C%20Westminster%2C%20CO%2080031"
@@ -3092,7 +3092,7 @@
       "has_video": false,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": 148,
+      "cam_ranking": 156,
       "anecdote": "Man, to be a broke 18-year-old in the Air Force again. Seven par 3s and two kind-of par 4s. I played a lot of golf here.",
       "apple_maps": "https://maps.apple.com/?q=6865%20Galley%20Rd%2C%20Colorado%20Springs%2C%20CO%2080915",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=6865%20Galley%20Rd%2C%20Colorado%20Springs%2C%20CO%2080915"
@@ -3113,7 +3113,7 @@
       "has_video": true,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": 149,
+      "cam_ranking": 157,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=10500%20E%20Hampden%20Ave%2C%20Denver%2C%20CO%2080014",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=10500%20E%20Hampden%20Ave%2C%20Denver%2C%20CO%2080014"
@@ -3134,7 +3134,7 @@
       "has_video": true,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": 150,
+      "cam_ranking": 158,
       "anecdote": "Sand greens, a cash box, no clubhouse, and most of the flags are falling over. After about three holes, you’ve probably seen enough. Somehow, still one of my favorite golf experiences in the state.",
       "apple_maps": "https://maps.apple.com/?q=44161%20County%20Highway%20109%2C%20Hugo%2C%20CO%2080821",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=44161%20County%20Highway%20109%2C%20Hugo%2C%20CO%2080821"
@@ -3155,7 +3155,7 @@
       "has_video": true,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": 30,
+      "cam_ranking": 31,
       "anecdote": "Like Hiwan, but better. This place is public, and it’s worth the drive.",
       "apple_maps": "https://maps.apple.com/?q=1700%20County%20Road%2067J%2C%20Red%20Feather%20Lakes%2C%20CO%2080545",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=1700%20County%20Road%2067J%2C%20Red%20Feather%20Lakes%2C%20CO%2080545"
@@ -3225,7 +3225,7 @@
     },
     {
       "id": 154,
-      "name": "Adriel Hills Condominium Associates",
+      "name": "Adriel Hills Golf Course",
       "city": "Fort Collins",
       "region": "Front Range North",
       "type": "Private",
@@ -3267,7 +3267,7 @@
     },
     {
       "id": 156,
-      "name": "Aspen Golf & Tennis Club",
+      "name": "Aspen Golf Club",
       "city": "Aspen",
       "region": "Mountain Area",
       "type": "Public",
@@ -3512,7 +3512,7 @@
       "has_video": false,
       "cost_level": null,
       "accessibility_level": 5,
-      "cam_ranking": null,
+      "cam_ranking": 11,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=33400A%20Catamount%20Drive%2C%20Steamboat%20Springs%2C%20CO%2080487",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=33400A%20Catamount%20Drive%2C%20Steamboat%20Springs%2C%20CO%2080487"
@@ -3876,7 +3876,7 @@
     },
     {
       "id": 185,
-      "name": "Cornterstone Club",
+      "name": "Cornerstone Club",
       "city": "Montrose",
       "region": "West Slope",
       "type": "Private",
@@ -4100,7 +4100,7 @@
       "has_video": true,
       "cost_level": null,
       "accessibility_level": null,
-      "cam_ranking": null,
+      "cam_ranking": 154,
       "anecdote": "Support your local goat tracks. Eagle Trace permanently closed in 2026, and once these places are gone, they’re gone.",
       "apple_maps": "https://maps.apple.com/?q=1200%20Clubhouse%20Dr%2C%20Broomfield%2C%20CO%2080020",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=1200%20Clubhouse%20Dr%2C%20Broomfield%2C%20CO%2080020"
@@ -4233,7 +4233,7 @@
     },
     {
       "id": 202,
-      "name": "Foothils Championship 18",
+      "name": "Foothills Championship 18",
       "city": "Denver",
       "region": "Denver Area",
       "type": "Public",
@@ -4254,7 +4254,7 @@
     },
     {
       "id": 203,
-      "name": "Foothils Par 3",
+      "name": "Foothills Par 3",
       "city": "Denver",
       "region": "Denver Area",
       "type": "Public",
@@ -4268,7 +4268,7 @@
       "has_video": false,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": null,
+      "cam_ranking": 151,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=3901%20S%20Carr%20St%2C%20Denver%2C%20CO%2080235",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=3901%20S%20Carr%20St%2C%20Denver%2C%20CO%2080235"
@@ -4632,7 +4632,7 @@
     },
     {
       "id": 221,
-      "name": "Highlands Hills Golf Course",
+      "name": "Highland Hills Golf Course",
       "city": "Greeley",
       "region": "Front Range North",
       "type": "Public",
@@ -4674,7 +4674,7 @@
     },
     {
       "id": 223,
-      "name": "Holydot Golf Course",
+      "name": "Hollydot Golf Course",
       "city": "Colorado City",
       "region": "Front Range South",
       "type": "Public",
@@ -4884,7 +4884,7 @@
     },
     {
       "id": 233,
-      "name": "Lakota Canyon Ranch Golf Club",
+      "name": "Lakota Links Golf Course",
       "city": "New Castle",
       "region": "West Slope",
       "type": "Public",
@@ -5192,7 +5192,7 @@
       "has_video": false,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": null,
+      "cam_ranking": 136,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=2301%20West%20Mill%20St%2C%20Brush%2C%20CO%2080723",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=2301%20West%20Mill%20St%2C%20Brush%2C%20CO%2080723"
@@ -5549,7 +5549,7 @@
       "has_video": false,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": null,
+      "cam_ranking": 110,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=13300%20Riverdale%20Rd%2C%20Brighton%2C%20CO%2080602",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=13300%20Riverdale%20Rd%2C%20Brighton%2C%20CO%2080602"
@@ -5675,7 +5675,7 @@
       "has_video": false,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": null,
+      "cam_ranking": 111,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=17408%20CO-14%2C%20Sterling%2C%20CO%2080751",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=17408%20CO-14%2C%20Sterling%2C%20CO%2080751"
@@ -6032,7 +6032,7 @@
       "has_video": false,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": null,
+      "cam_ranking": 93,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=1200%20Cornell%20Dr%2C%20Longmont%2C%20CO%2080503",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=1200%20Cornell%20Dr%2C%20Longmont%2C%20CO%2080503"
@@ -6208,7 +6208,7 @@
     {
       "id": 296,
       "name": "Wind Walker Ranch",
-      "city": "Steam Boat Springs",
+      "city": "Steamboat Springs",
       "region": "Mountain Area",
       "type": "Private",
       "address": "18 CO-131, Steamboat Springs, CO 80487",
@@ -6284,14 +6284,14 @@
       "has_video": true,
       "cost_level": null,
       "accessibility_level": null,
-      "cam_ranking": null,
+      "cam_ranking": 101,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=401%20Glasgow%20Ave%2C%20Bldg%201054%2C%20Colorado%20Springs%2C%20CO%2080914",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=401%20Glasgow%20Ave%2C%20Bldg%201054%2C%20Colorado%20Springs%2C%20CO%2080914"
     },
     {
       "id": 300,
-      "name": "Boomerang Golf Links - Mike Lee 9",
+      "name": "Mike Lee 9 at Boomerang Links",
       "city": "Greeley",
       "region": "Front Range North",
       "type": "Public",
@@ -6305,7 +6305,7 @@
       "has_video": true,
       "cost_level": 1,
       "accessibility_level": 1,
-      "cam_ranking": null,
+      "cam_ranking": 146,
       "anecdote": "",
       "apple_maps": "https://maps.apple.com/?q=7309%20W%204th%20St%20Greeley%2C%20CO%2080634",
       "google_maps": "https://www.google.com/maps/search/?api=1&query=7309%20W%204th%20St%20Greeley%2C%20CO%2080634"
