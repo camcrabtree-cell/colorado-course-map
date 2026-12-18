@@ -6,19 +6,6 @@
  },
  "episodes": [
   {
-   "key": "test-synthetic-1",
-   "title": "SYNTHETIC TEST: Not a Real Episode",
-   "date": "2026-12-17T22:00:00+00:00",
-   "duration_sec": 593,
-   "description": "Synthetic Test Drive entry to prove new feed items appear without editing the page.",
-   "image": "https://pbcdn1.podbean.com/imglogo/image-logo/22950307/Navy_cream_and_orange_podcast_logobt77o.png",
-   "audio_url": "https://mcdn.podbean.com/mf/web/3ympyp4qev4pybjd/Intro.mp3",
-   "episode_page": "https://camcrabtree.podbean.com/",
-   "synthetic": true,
-   "youtube_id": "PyIqpxoZmNQ",
-   "spotify_id": null
-  },
-  {
    "key": "camcrabtree.podbean.com/0c5c069e-01e3-3289-9374-b89b469ecfe2",
    "title": "The $500 Colorado Golf Trip Challenge: 3 Days, 2 Itineraries",
    "date": "2026-12-16T17:13:43+00:00",
@@ -55,8 +42,6 @@
    "spotify_id": "4pL8I8ng2IDXncxBOn369b"
   }
  ],
- "updated_at": "2026-12-17T23:55:02+00:00",
- "warnings": [
-  "RSS unavailable (simulated RSS failure); kept last successful episode list"
- ]
+ "updated_at": "2026-12-18T00:03:59+00:00",
+ "warnings": []
 }
