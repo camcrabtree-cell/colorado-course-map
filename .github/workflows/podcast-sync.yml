@@ -1,0 +1,34 @@
+# Golfin' Colorado episode sync (owner 2026-12-17). Hourly; PREVIEW ONLY for now:
+# writes podcast/episodes.json on the podcast-preview branch, which only the Test Drive page reads.
+# Production activation = add a step writing podcast/episodes.json on main WITHOUT --fixtures (see HANDOFF).
+name: Podcast episodes sync
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: podcast-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: podcast-preview
+          path: preview
+      - name: Sync preview episode data (real feeds + preview-only test fixtures)
+        run: python3 podcast/sync_podcast.py --out preview/podcast/episodes.json --fixtures preview/podcast/fixtures
+      - name: Commit if changed
+        working-directory: preview
+        run: |
+          git add podcast/episodes.json
+          if git diff --cached --quiet; then echo "No episode changes"; exit 0; fi
+          git config user.name "podcast-sync[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Podcast episodes sync (preview) $(date -u +%FT%TZ)" -- podcast/episodes.json
+          git push origin HEAD:podcast-preview
