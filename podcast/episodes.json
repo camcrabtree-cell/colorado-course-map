@@ -56,5 +56,7 @@
   }
  ],
  "updated_at": "2026-12-17T23:55:02+00:00",
- "warnings": []
+ "warnings": [
+  "RSS unavailable (simulated RSS failure); kept last successful episode list"
+ ]
 }
