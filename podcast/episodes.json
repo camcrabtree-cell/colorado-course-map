@@ -1,0 +1,47 @@
+{
+ "sources": {
+  "rss": "https://feed.podbean.com/camcrabtree/feed.xml",
+  "youtube": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFWRdi2mSJcG-ZldhLekcyug",
+  "spotify": "https://open.spotify.com/show/5O9AEULL7YUp4nXdjw6Bvh"
+ },
+ "episodes": [
+  {
+   "key": "camcrabtree.podbean.com/0c5c069e-01e3-3289-9374-b89b469ecfe2",
+   "title": "The $500 Colorado Golf Trip Challenge: 3 Days, 2 Itineraries",
+   "date": "2026-12-16T17:13:43+00:00",
+   "duration_sec": 2038,
+   "description": "You've got $500, three days, and a flight into Denver. Where are you playing golf?",
+   "image": "https://pbcdn1.podbean.com/imglogo/image-logo/22950307/Navy_cream_and_orange_podcast_logobt77o.png",
+   "audio_url": "https://mcdn.podbean.com/mf/web/9yacnufsajax43s9/Episode_2bloog.mp3",
+   "episode_page": "https://camcrabtree.podbean.com/e/the-500-colorado-golf-trip-challenge-3-days-2-itineraries/",
+   "youtube_id": "6lLv-BKXbMc",
+   "spotify_id": "2o5nbVSmaVqvtFXsQUTkTN"
+  },
+  {
+   "key": "camcrabtree.podbean.com/21517423-3d3e-3770-b342-f34cfb1a5f98",
+   "title": "Rodeo Dunes: Is Colorado's Next Great Golf Destination Here?",
+   "date": "2026-11-11T19:47:20+00:00",
+   "duration_sec": 3013,
+   "description": "Is Rodeo Dunes about to change Colorado golf forever? In our first official episode of Golfin' Colorado, Cam and Michael share their firsthand experiences at Rodeo Dunes, from its authentic Western atmosphere and unique course design to its ambitious…",
+   "image": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog22950307/IMG_2032.png",
+   "audio_url": "https://mcdn.podbean.com/mf/web/g7ye6esibm8awynw/Episode_17tw5l.mp3",
+   "episode_page": "https://camcrabtree.podbean.com/e/rodeo-dunes-is-colorados-next-great-golf-destination-here/",
+   "youtube_id": null,
+   "spotify_id": "52EccAnxVyIHfhphDYeEaI"
+  },
+  {
+   "key": "camcrabtree.podbean.com/d55a7f50-70a3-3d0c-bcbb-172b454ceb23",
+   "title": "Welcome to Golfin Colorado – With Cam & Michael",
+   "date": "2026-11-11T19:36:29+00:00",
+   "duration_sec": 593,
+   "description": "Welcome to Golfin Colorado, presented by Colorado AvidGolfer! Meet hosts Cam Crabtree and Michael Colander as they introduce the show and their mission to explore golf across the Centennial State.",
+   "image": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog22950307/IMG_2032.png",
+   "audio_url": "https://mcdn.podbean.com/mf/web/3ympyp4qev4pybjd/Intro.mp3",
+   "episode_page": "https://camcrabtree.podbean.com/e/welcome-to-golfin-colorado-%e2%80%93-with-cam-michael/",
+   "youtube_id": "PyIqpxoZmNQ",
+   "spotify_id": "4pL8I8ng2IDXncxBOn369b"
+  }
+ ],
+ "updated_at": "2026-12-18T00:03:59+00:00",
+ "warnings": []
+}
