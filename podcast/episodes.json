@@ -43,7 +43,5 @@
   }
  ],
  "updated_at": "2026-12-18T00:03:59+00:00",
- "warnings": [
-  "YouTube unavailable (fetch failed (22) for www.youtube.com); kept last known videos"
- ]
+ "warnings": []
 }
