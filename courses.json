@@ -1,8 +1,8 @@
 {
   "meta": {
     "schema_version": 3,
-    "generated_at": "2027-01-01T19:08:54.192353Z",
-    "generated_at_unix": 1798830534,
+    "generated_at": "2027-01-01T22:43:54.776109Z",
+    "generated_at_unix": 1798843434,
     "count": 300,
     "source_file": "co_courses.xlsx",
     "warnings": [
@@ -3144,7 +3144,7 @@
       "name": "Fox Acres Country Club",
       "city": "Red Feather Lakes",
       "region": "Denver Area",
-      "type": "Private",
+      "type": "Public",
       "address": "1700 County Road 67J, Red Feather Lakes, CO 80545",
       "lat": 40.806079,
       "lng": -105.572864,
