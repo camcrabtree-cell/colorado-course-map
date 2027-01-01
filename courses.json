@@ -1,8 +1,8 @@
 {
   "meta": {
     "schema_version": 3,
-    "generated_at": "2026-12-29T01:36:23.955910Z",
-    "generated_at_unix": 1798508183,
+    "generated_at": "2027-01-01T19:08:54.192353Z",
+    "generated_at_unix": 1798830534,
     "count": 300,
     "source_file": "co_courses.xlsx",
     "warnings": [
@@ -120,7 +120,7 @@
       "name": "Broadmoor Golf Club East",
       "city": "Colorado Springs",
       "region": "Front Range South",
-      "type": "Private",
+      "type": "Resort",
       "address": "1 Lake Avenue, Colorado Springs, CO 80906",
       "lat": 38.788274,
       "lng": -104.850594,
@@ -288,7 +288,7 @@
       "name": "Broadmoor Golf Club West",
       "city": "Colorado Springs",
       "region": "Front Range South",
-      "type": "Private",
+      "type": "Resort",
       "address": "1 Lake Avenue, Colorado Springs, CO 80906",
       "lat": 38.788932,
       "lng": -104.850688,
@@ -2661,7 +2661,7 @@
       "name": "Country Club at Woodmoor",
       "city": "Monument",
       "region": "Front Range South",
-      "type": "Semi-Private",
+      "type": "Private",
       "address": "18945 Pebble Beach Way, Monument, CO 80132",
       "lat": 39.106337,
       "lng": -104.84007,
